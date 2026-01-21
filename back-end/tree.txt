@@ -1,0 +1,47 @@
+.
+├── Dockerfile
+├── package.json
+├── package-lock.json
+├── prisma
+│   └── schema.prisma
+├── prisma.config.js
+├── src
+│   ├── controllers
+│   │   ├── auth.controller.js
+│   │   └── expense.controller.js
+│   ├── middleware
+│   │   ├── auth.js
+│   │   └── errorHandler.js
+│   ├── routes
+│   │   ├── auth.routes.js
+│   │   └── expense.routes.js
+│   └── server.js
+└── tree.txt
+
+5 directories, 13 files
+postgres=# CREATE USER expense_user WITH PASSWORD "expensepassword"
+postgres-# ,
+postgres-# ^C
+postgres=# CREATE USER expense_user WITH PASSWORD "expensepassword";
+ERROR:  syntax error at or near ""expensepassword""
+LINE 1: CREATE USER expense_user WITH PASSWORD "expensepassword";
+                                               ^
+postgres=# CREATE USER expense_user WITH PASSWORD 'expensepassword';
+CREATE ROLE
+postgres=# CREATE DATABASE expense_tracker
+postgres-# ;
+^CCancel request sent
+ERROR:  canceling statement due to user request
+postgres=# ^C
+postgres=# CREATE DATABASE expense_tracker;
+CREATE DATABASE
+postgres=# GRANT ALL PRIVILEGES ON DATABASE expense_tracker TO expense_user;
+GRANT
+postgres=# \c
+You are now connected to database "postgres" as user "postgres".
+postgres=# GRANT ALL ON SCHEMA public TO expense_user;
+GRANT
+
+
+TestPassword@2030
+TestPass

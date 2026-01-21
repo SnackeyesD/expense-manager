@@ -41,7 +41,8 @@ const ExpenseItem = ({ expense, onDeleted }) => {
   const formatAmount = (amount) => {
     return new Intl.NumberFormat('fr-FR', {
       style: 'currency',
-      currency: 'EUR'
+      currency: 'XAF',
+      minimumFractionDigits: 0
     }).format(amount);
   };
 

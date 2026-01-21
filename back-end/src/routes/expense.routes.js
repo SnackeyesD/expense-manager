@@ -12,7 +12,8 @@ const VALID_CATEGORIES = [
   'Loisirs',
   'Santé',
   'Éducation',
-  'Autre'
+  'Autre',
+  ''
 ];
 
 router.use(authMiddleware);
