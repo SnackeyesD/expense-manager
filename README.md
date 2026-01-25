@@ -338,10 +338,4 @@ Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou un
 
 MIT
 
-## 👤 Auteur
-
-Votre nom - [Votre GitHub](https://github.com/votre-username)
-
----
-
-**Note** : N'oubliez pas de changer le `JWT_SECRET` en production et d'utiliser des variables d'environnement sécurisées !
+## 👤 Sayi Gloire Messia
